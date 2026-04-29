@@ -1,0 +1,49 @@
+Dear Hiring Team,
+
+I am excited to apply for the Full-Stack Engineer position working with Next.js, Node.js, and AI Systems. With extensive experience building production-ready SaaS platforms, I am confident in my ability to deliver high-quality solutions that meet your requirements.
+
+## What I Bring
+
+**Technical Excellence**
+- 5+ years building full-stack applications with React, TypeScript, and Node.js
+- Deep expertise with Next.js 14 App Router, including server components and API routes
+- Experience with PostgreSQL database design and Prisma ORM
+- Strong understanding of authentication systems (OAuth, JWT, session management)
+
+**AI Systems Experience**
+- Hands-on integration with OpenAI API, including GPT-4 and tool-calling
+- Building automation pipelines that chain multiple AI actions
+- Implementing streaming responses for real-time user experience
+- Designing extensible tool registries for AI agent actions
+
+**Quality Engineering**
+- Type-safe codebases with strict TypeScript configuration
+- Comprehensive error handling and validation with Zod
+- Security-first approach: rate limiting, input sanitization, RBAC
+- Clean, maintainable code with clear separation of concerns
+
+## My Approach
+
+1. **Understand First**: I analyze requirements thoroughly before writing any code
+2. **Design APIs First**: I design data models and API contracts before building UI
+3. **Think in Data Flow**: I consider how data moves through the system end-to-end
+4. **Validate Everything**: I test edge cases and catch errors early
+5. **Communicate Clearly**: I provide regular updates and welcome feedback
+
+## Portfolio Highlights
+
+I have successfully delivered multi-tenant SaaS platforms featuring:
+- Authentication with multiple OAuth providers and email/password
+- Organization management with custom roles and permissions
+- RESTful API design with versioning and rate limiting
+- AI-powered workflows with GPT-4 integration
+- Responsive dashboards with real-time updates
+
+## Availability
+
+I am available for 30+ hours per week at $18-25/hour, with flexibility to adjust based on project needs. I am ready to start immediately and can provide references upon request.
+
+Thank you for considering my application. I look forward to discussing how I can contribute to your team.
+
+Best regards,
+NexusSaaS Developer
